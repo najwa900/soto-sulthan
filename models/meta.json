@@ -1,0 +1,27 @@
+{
+  "target": "total_penjualan",
+  "fitur": [
+    "hari_minggu",
+    "bulan",
+    "tanggal_hari",
+    "akhir_pekan",
+    "lag_1",
+    "lag_7",
+    "ma_7",
+    "ma_14"
+  ],
+  "model": "Linear Regression",
+  "metrik_uji": {
+    "MAE": 40982.61899150084,
+    "RMSE": 51998.0159345242,
+    "R2": -0.05138750233392875
+  },
+  "baseline_mae_uji": 39433.67697594502,
+  "tanggal_data_terakhir": "2026-10-15",
+  "catatan_data": "15 hari pertama data asli DS, selebihnya sintetis",
+  "versi": {
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6"
+  }
+}
